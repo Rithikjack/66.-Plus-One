@@ -32,7 +32,7 @@ Thus, the result should be [1,0].
             }
              digits[i]=0;       
         }
-        int newnumber[] = new int[n+1];
+        int newnumber[] = new int[n+1]; // create a new array [1,0,0,0] int empty array values are  0  example:999 ->[1,0,0,0]
          newnumber[0]=1;
         return newnumber;
     }
